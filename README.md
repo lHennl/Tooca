@@ -2,6 +2,5 @@
 > [!TIP]
 > **Just ask your agent:** *"ta."*
 
-> # Sla-por-hora
-> [!Importante]
+# Sla-por-hora
 > [!IMPORTANT]
