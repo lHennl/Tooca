@@ -1,2 +1,3 @@
 # Sla-por-hora
-NHE
+> [!TIP]
+> **Just ask your agent:** *"ta."*
