@@ -3,5 +3,9 @@
 > **Just ask your agent:** *"ta."*
 
 # Sla-por-hora
-> [!Importante]
+> [!IMPORTANT]
 > **Just ask your agent:** *"ta."*
+
+# Sla-por-hora
+> [!NOTE]
+> **Just ask your agent:** *"ta."*****
