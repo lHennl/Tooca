@@ -33,8 +33,15 @@ A escolha será vasta, no sistema contém:
 > **É importante destacar que o projeto está em desenvolvimento contínuo, ou seja, pode haver erros e itens ainda não adicionados**
 
 ## Funcionalidades
-Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo as principais e as específicas, por isso vai muito além das escolhas bases recitada em [Sobre](#sobre), sendo elas:
+Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo as principais, ou seja, os requesitos funcionais e não funcionais, por isso vai muito além das escolhas bases recitada em [Sobre](#sobre), sendo elas:
 
-### Principais
+### Funcionais
+1. Página inicial
+2. Aba de Categorias
+3. Aba de BestSellers
+4. Aba de Pesquisa
+5. Livros (nome, categoria, faixa etária)
+6. Aba de Inventário
+7. Aba de Perfil (Livros desejados, não lidos, lendo e lidos)
 
-### Específicas
+### Não Funcionais
