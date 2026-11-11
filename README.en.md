@@ -37,15 +37,15 @@ The selection will be wide, the system includes:
 <!-- Texto traduzido do google, ajeitar -->
 
 ## Features
-Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo as principais, ou seja, os requesitos funcionais e não funcionais, por isso vai muito além das escolhas bases recitada em [About](#about), sendo elas:
+In return, the Paginare project's functionalities are multiple, encompassing the main ones, that is, the functional and non-functional requirements, so it goes far beyond the basic choices mentioned in [About](#about), which are:
 
-### Funcionais
-1. Página inicial
-2. Aba de Categorias
-3. Aba de BestSellers
-4. Aba de Pesquisa
-5. Livros (nome, categoria, faixa etária)
-6. Aba de Inventário
-7. Aba de Perfil (Livros desejados, não lidos, lendo e lidos)
+### Functional
+1. Home page
+2. Categories tab
+3. BestSellers tab
+4. Search tab
+5. Books (name, category, age range)
+6. Inventory tab
+7. Profile tab (Wishlist, Unread, Reading, and Read Books)
 
-### Não Funcionais
+### Non-Functional
