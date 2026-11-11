@@ -33,21 +33,8 @@ A escolha será vasta, no sistema contém:
 > **É importante destacar que o projeto está em desenvolvimento contínuo, ou seja, pode haver erros e itens ainda não adicionados**
 
 ## Funcionalidades
-> [!IMPORTANT]
-> **Just ask your agent:** *"ta."*
+Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo as principais e as específicas, por isso vai muito além das escolhas bases recitada em [Sobre](#sobre), sendo elas:
 
-# Sla-por-hora
-> [!NOTE]
-> **Just ask your agent:** *"ta."*****
+### Principais
 
-# Teste 1
-> [!NOTE]
-> **Testando Como Funcionam As Letras:**
-> 
-Isso deve estar normal
-> 
-*Isso deve estar em itálico*
-> 
-**Isso deve estar em negrito**
-> 
-***Isso deve estar ambos em negrito e em itálico***
+### Específicas
