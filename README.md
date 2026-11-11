@@ -1,5 +1,5 @@
 <p align = "center">
-  Português | <a href="READM.en.md">Inglês</a>
+  Português | <a href="README.en.md">Inglês</a>
 </p>
 
 <!-- Essa parte será o sumário (Sumário) -->
