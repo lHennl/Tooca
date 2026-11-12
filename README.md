@@ -54,7 +54,7 @@ Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo
 3. Aba de BestSellers
 4. Aba de Pesquisa
 5. Aba de Inventário
-6. Aba de Autor (Demonstrando livros desenvolvidos pelo autor específico que deseja visualizar)
+6. Aba de Autor (Mostra todos os livros escritos por um autor específico que estão no sistema)
 7. Livros (nome, categoria, faixa etária, avaliação / feedback)
 8. Aba de Perfil (Livros desejados, não lidos, lendo e lidos)
 
