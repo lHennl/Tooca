@@ -24,9 +24,15 @@ A escolha será vasta, no sistema contém:
       - Suspense/thriller
       - Fantasia
       - Romance
+      - História
+      - Filosofia
   
   - BestSellers
+  - Em alta
+  - Recomendação
   - Aba de Pesquisa
+  - Aba de Autor
+  - Perfil (Meu progresso /  Minha estante)
   
 
 > [!NOTE]
