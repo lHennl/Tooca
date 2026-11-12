@@ -45,3 +45,14 @@ Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo
 7. Aba de Perfil (Livros desejados, não lidos, lendo e lidos)
 
 ### Não Funcionais
+
+> [!NOTE]
+> **Nossa equipe está realizando e idealizando criações de funções futuras, para ideias e feedbacks tanto de erros quanto de adicionais ao projeto, pode nos contatar**
+
+## Tecnologias Utilizadas
+## Estrutura do projeto
+## Instalação
+## Como utilizar
+## Desenvolvedores
+## Licença
+## Agradecimentos
