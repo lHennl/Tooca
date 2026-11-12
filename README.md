@@ -69,6 +69,12 @@ Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo
 ## Tecnologias Utilizadas
 ## Estrutura do projeto
 ## Instalação
+### Projeto
+
+### Fluxograma
+https://miro.com/app/board/uXjVERHSG40=/?share_link_id=594531961048
+### Slide
+
 ## Como utilizar
 ## Desenvolvedores
 ## Licença
