@@ -13,21 +13,29 @@
 <!-- Texto traduzido do google, ajeitar -->
 
 ## About
-**Paginare** It's a practical and collaborative alternative for a system of meeting and sharing books of all kinds of genres and tastes to get people started on developing an interest in reading. `Paginare`
+**Paginare** is a practical and collaborative alternative for a system of meeting and sharing books of all kinds of genres and tastes to get the general people started on developing an interest in reading. `Paginare`
 
 The selection will be wide, the system includes: 
   - Categories
       - Children's literature
-      - Young adult literature
+      - Young Adult literature
       - Education
       - Fiction
       - Horror
-      - Suspense/thriller
+      - Suspense/Thriller
       - Fantasy
       - Romance
+      - History
+      - Filosofy
+      - Sci-Fi
   
   - BestSellers
+  - Current 
+  - 
+  - Recommended
   - Search Tab
+  - Author Tab
+  - User Profile ( My Progress / My Shelf )
   
 
 > [!NOTE]
@@ -49,3 +57,14 @@ In return, the **Paginare** project's functionalities are multiple, encompassing
 7. Profile tab (Wishlist, Unread, Reading, and Read Books)
 
 ### Non-Functional
+
+> [!NOTE]
+> **Our team is currently idealizing and working on the creation and implementation of future features, for ideas and feedback on mistakes or addittions to the project, please contact us**
+
+## Technologies Used
+## Project Structure
+## Instalation
+## How to Use
+## Developers
+## Licence
+## Special Thanks
