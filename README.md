@@ -8,6 +8,12 @@
 ## Sumário
 - [Sobre](#sobre)
 - [Funcionalidades](#funcionalidades)
+- [Tecnologias Utilizadas](#tecnologias_utilizadas)
+- [Estrutura do projeto](#estutura_do_projeto)
+- [Instalação](instalação)
+- [Como utilizar](como_utilizar)
+- [Desenvolvedores](desenvolvedores)
+- [Licença](licença)
 
 <!-- Essa parte seria a descrição do projeto (Sobre) -->
 
@@ -26,6 +32,7 @@ A escolha será vasta, no sistema contém:
       - Romance
       - História
       - Filosofia
+      - Ficção científica
   
   - BestSellers
   - Em alta
@@ -42,17 +49,21 @@ A escolha será vasta, no sistema contém:
 Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo as principais, ou seja, os requesitos funcionais e não funcionais, por isso vai muito além das escolhas bases recitada em [Sobre](#sobre), sendo elas:
 
 ### Funcionais
-1. Página inicial
+1. Página inicial (conterá a aba de recomendação)
 2. Aba de Categorias
 3. Aba de BestSellers
 4. Aba de Pesquisa
-5. Livros (nome, categoria, faixa etária)
-6. Aba de Inventário
-7. Aba de Perfil (Livros desejados, não lidos, lendo e lidos)
+5. Aba de Inventário
+6. Aba de Autor (Demonstrando livros desenvolvidos pelo autor específico que deseja visualizar)
+7. Livros (nome, categoria, faixa etária, avaliação / feedback)
+8. Aba de Perfil (Livros desejados, não lidos, lendo e lidos)
 
 ### Não Funcionais
+1. Tempo de carregamento curto (2 a 3 segundos por tela)
+2. Segurança do usuário no sistema
+3. Acessibilidade
 
-> [!NOTE]
+> [!IMPORTANT]
 > **Nossa equipe está realizando e idealizando criações de funções futuras, para ideias e feedbacks tanto de erros quanto de adicionais ao projeto, pode nos contatar**
 
 ## Tecnologias Utilizadas
@@ -61,4 +72,3 @@ Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo
 ## Como utilizar
 ## Desenvolvedores
 ## Licença
-## Agradecimentos
