@@ -37,7 +37,7 @@ The selection will be wide, the system includes:
 <!-- Texto traduzido do google, ajeitar -->
 
 ## Features
-In return, the Paginare project's functionalities are multiple, encompassing the main ones, that is, the functional and non-functional requirements, so it goes far beyond the basic choices mentioned in [About](#about), which are:
+In return, the **Paginare** project's functionalities are multiple, encompassing the main ones, that is, the functional and non-functional requirements, so it goes far beyond the basic choices mentioned in [About](#about), which are:
 
 ### Functional
 1. Home page
