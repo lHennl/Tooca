@@ -8,6 +8,12 @@
 ## Summary
 - [About](#about)
 - [Features](#features)
+- [Technologies Used](#technologies_used)
+- [Project Structure](#project_structure)
+- [Instalation](#instalation)
+- [How To Use](#how_to_use)
+- [Developers](#developers)
+- [License](#license)
 
 <!-- Essa parte seria a descrição do projeto (Sobre / About) -->
 <!-- Texto traduzido do google, ajeitar -->
@@ -30,8 +36,7 @@ The selection will be wide, the system includes:
       - Sci-Fi
   
   - BestSellers
-  - Current 
-  - 
+  - Trending
   - Recommended
   - Search Tab
   - Author Tab
@@ -42,7 +47,6 @@ The selection will be wide, the system includes:
 > **It's important to point out that the project is continuously being developed, so there may be mistakes and things not yet added**
 
 <!-- Essa parte seria a Funcionalidades (funcionalidades / features) -->
-<!-- Texto traduzido do google, ajeitar -->
 
 ## Features
 In return, the **Paginare** project's functionalities are multiple, encompassing the main ones, that is, the functional and non-functional requirements, so it goes far beyond the basic choices mentioned in [About](#about), which are:
@@ -52,11 +56,15 @@ In return, the **Paginare** project's functionalities are multiple, encompassing
 2. Categories tab
 3. BestSellers tab
 4. Search tab
-5. Books (name, category, age range)
-6. Inventory tab
-7. Profile tab (Wishlist, Unread, Reading, and Read Books)
+5. Inventory tab
+6. Author tab (Shows all books written by a specific author currently in the system)
+7. Books (name, category, age range)
+8. Profile tab (Wishlist, Unread, Reading, and Read Books)
 
 ### Non-Functional
+1. Short load time ( 2 to 3 seconds by tab)
+2. User in-system security
+3. Acessibility Options
 
 > [!NOTE]
 > **Our team is currently idealizing and working on the creation and implementation of future features, for ideas and feedback on mistakes or addittions to the project, please contact us**
@@ -67,4 +75,3 @@ In return, the **Paginare** project's functionalities are multiple, encompassing
 ## How to Use
 ## Developers
 ## Licence
-## Special Thanks
