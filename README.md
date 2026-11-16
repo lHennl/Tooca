@@ -18,7 +18,7 @@
 <!-- Essa parte seria a descrição do projeto (Sobre) -->
 
 ## Sobre
-**Paginare** trata-se de uma alternativa prática e colaborativa de um sistema de encontro e disponibilização de livros de quaisquer tipos de gêneros e gostos para introduzir a população em geral a começar se a afeiçoar pela aptidão a leitura. `Paginare`
+**Tooca** trata-se de uma alternativa prática e colaborativa de um sistema de encontro e disponibilização de livros de quaisquer tipos de gêneros e gostos para introduzir a população em geral a começar se a afeiçoar pela aptidão a leitura. `Tooca`
 
 A escolha será vasta, no sistema contém:
   - Categorias
@@ -46,7 +46,7 @@ A escolha será vasta, no sistema contém:
 > **É importante destacar que o projeto está em desenvolvimento contínuo, ou seja, pode haver erros e itens ainda não adicionados**
 
 ## Funcionalidades
-Em retorno, as funcionalidades do projeto **Paginare** são múltiplas, contendo as principais, ou seja, os requesitos funcionais e não funcionais, por isso vai muito além das escolhas bases recitada em [Sobre](#sobre), sendo elas:
+Em retorno, as funcionalidades do projeto **Tooca** são múltiplas, contendo as principais, ou seja, os requesitos funcionais e não funcionais, por isso vai muito além das escolhas bases recitada em [Sobre](#sobre), sendo elas:
 
 ### Funcionais
 1. Página inicial (conterá a aba de recomendação)
