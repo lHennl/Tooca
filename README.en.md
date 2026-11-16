@@ -19,7 +19,7 @@
 <!-- Texto traduzido do google, ajeitar -->
 
 ## About
-**Paginare** is a practical and collaborative alternative for a system of meeting and sharing books of all kinds of genres and tastes to get the general people started on developing an interest in reading. `Paginare`
+**Tooca** is a practical and collaborative alternative for a system of meeting and sharing books of all kinds of genres and tastes to get the general people started on developing an interest in reading. `Tooca`
 
 The selection will be wide, the system includes: 
   - Categories
@@ -49,7 +49,7 @@ The selection will be wide, the system includes:
 <!-- Essa parte seria a Funcionalidades (funcionalidades / features) -->
 
 ## Features
-In return, the **Paginare** project's functionalities are multiple, encompassing the main ones, that is, the functional and non-functional requirements, so it goes far beyond the basic choices mentioned in [About](#about), which are:
+In return, the **Tooca** project's functionalities are multiple, encompassing the main ones, that is, the functional and non-functional requirements, so it goes far beyond the basic choices mentioned in [About](#about), which are:
 
 ### Functional
 1. Home page
