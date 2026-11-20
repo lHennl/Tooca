@@ -1,202 +1,108 @@
-{
-  "nbformat": 4,
-  "nbformat_minor": 0,
-  "metadata": {
-    "colab": {
-      "provenance": []
-    },
-    "kernelspec": {
-      "name": "python3",
-      "display_name": "Python 3"
-    },
-    "language_info": {
-      "name": "python"
-    }
-  },
-  "cells": [
-    {
-      "cell_type": "code",
-      "execution_count": null,
-      "metadata": {
-        "colab": {
-          "base_uri": "https://localhost:8080/"
-        },
-        "collapsed": true,
-        "id": "eoG6mqbvyeTI",
-        "outputId": "b9d9bd94-b0f0-4787-ce60-6e7822889d21"
-      },
-      "outputs": [
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
-            "============================\n",
-            "            Tooca           \n",
-            "============================\n",
-            "    Sistema de Biblioteca   \n",
-            "============================\n",
-            "\n",
-            "Bem vindo ao Tooca, o sistema de biblioteca virtual\n",
-            "\n",
-            "Escolha uma das opções abaixo\n",
-            "\n",
-            "1 = Funcionário\n",
-            "2 = Estudante\n",
-            "3 = Sair\n",
-            "\n",
-            "Escolha uma opção: 1\n",
-            "\n",
-            "============================\n",
-            "     Aba de funcionário     \n",
-            "============================\n",
-            "\n",
-            "1 = Cadastrar Livros\n",
-            "2 = Sair do sistema\n",
-            "\n",
-            "Escolha uma opção: 3\n",
-            "\n",
-            "Opção inválida\n",
-            "\n",
-            "============================\n",
-            "            Tooca           \n",
-            "============================\n",
-            "    Sistema de Biblioteca   \n",
-            "============================\n",
-            "\n",
-            "Bem vindo ao Tooca, o sistema de biblioteca virtual\n",
-            "\n",
-            "Escolha uma das opções abaixo\n",
-            "\n",
-            "1 = Funcionário\n",
-            "2 = Estudante\n",
-            "3 = Sair\n",
-            "\n",
-            "Escolha uma opção: --\n",
-            "\n",
-            "Até a próxima!\n",
-            "Encerrando o sistema...\n"
-          ]
-        }
-      ],
-      "source": [
-        "# Sistema de Biblioteca\n",
-        "\n",
-        "# ---------- Entrada ----------\n",
-        "\n",
-        "livros = []\n",
-        "\n",
-        "while True:\n",
-        "#Em resumo, tava dando um erro brutal, toda vez que faziamos algo o sistema não retornava, então fui pesquisar e precisava do while true para ter esse retorno\n",
-        "#Pelo que vi, ele serve como loop infinito, então se quiser parar tem que dar um break em algo, acho que seria bom na aba de sair do sistema mesmo.\n",
-        "\n",
-        "  print(\"============================\")\n",
-        "  print(\"            Tooca           \")\n",
-        "  print(\"============================\")\n",
-        "  print(\"    Sistema de Biblioteca   \")\n",
-        "  print(\"============================\")\n",
-        "\n",
-        "  print(\"\\nBem vindo ao Tooca, o sistema de biblioteca virtual\")\n",
-        "  print(\"\\nEscolha uma das opções abaixo\")\n",
-        "\n",
-        "  print('\\n1 = Funcionário')\n",
-        "  print('2 = Estudante')\n",
-        "  print('3 = Sair')\n",
-        "\n",
-        "  print()\n",
-        "  opção = input('Escolha uma opção: ')\n",
-        "\n",
-        "  # ---------- Aba funcionário ----------\n",
-        "\n",
-        "  #Queria colocar que pra entrar colocasse uma senha específica (IDEIA POVO)\n",
-        "\n",
-        "  if opção == \"1\":\n",
-        "    print(\"\\n============================\")\n",
-        "    print(\"     Aba de funcionário     \")\n",
-        "    print(\"============================\")\n",
-        "\n",
-        "    print('\\n1 = Cadastrar Livros')\n",
-        "    print('2 = Sair do sistema')\n",
-        "\n",
-        "    print()\n",
-        "    opção_funcionário = input('Escolha uma opção: ')\n",
-        "\n",
-        "     # ==== Aba funcionário - Cadastro de Livro ====\n",
-        "\n",
-        "    if opção_funcionário == \"1\":\n",
-        "      nome_livro = input(\"Nome do livro: \")\n",
-        "      autor_livro = input(\"Nome do autor: \")\n",
-        "      categoria = input(\"Nome da categoria: \")\n",
-        "\n",
-        "      livro = {\n",
-        "          \"Nome\": nome_livro,\n",
-        "          \"Autor\": autor_livro,\n",
-        "          \"Categoria\": categoria\n",
-        "      }\n",
-        "\n",
-        "      livros.append(livro)\n",
-        "      print(\"Livro Cadastrado\")\n",
-        "\n",
-        "    # ==== Aba funcionário - Saída do sistema ====\n",
-        "\n",
-        "    elif opção_funcionário == \"2\":\n",
-        "      print(\"\\nAté a próxima!\")\n",
-        "      print(\"Encerrando o sistema...\")\n",
-        "      break\n",
-        "\n",
-        "    else:\n",
-        "      print(\"\\nOpção inválida\")\n",
-        "      print()\n",
-        "\n",
-        "      #Tava tentando fazer retornar a aba escolhida, mas volta pro início, tentar ver isso\n",
-        "\n",
-        "\n",
-        "  # ---------- Aba Estudante ----------\n",
-        "\n",
-        "  elif opção == \"2\":\n",
-        "    print(\"\\n============================\")\n",
-        "    print(\"      Aba de Estudante      \")\n",
-        "    print(\"============================\")\n",
-        "\n",
-        "    print('\\n1 = Cadastrar Livros')\n",
-        "    print('2 = Sair do sistema')\n",
-        "\n",
-        "    print()\n",
-        "    opção_funcionário = input('Escolha uma opção: ')\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "\n",
-        "  # ---------- Aba Sair ----------\n",
-        "\n",
-        "  elif opção_funcionário == \"3\":\n",
-        "    print(\"\\nAté a próxima!\")\n",
-        "    print(\"Encerrando o sistema...\")\n",
-        "    break\n",
-        "\n",
-        "  # ---------- Opção Errada / Que não existe ----------\n",
-        "\n",
-        "  else:\n",
-        "      print(\"\\nOpção inválida\")"
-      ]
-    },
-    {
-      "cell_type": "code",
-      "source": [],
-      "metadata": {
-        "id": "QTNKtLkP61UB"
-      },
-      "execution_count": null,
-      "outputs": []
-    }
-  ]
-}
+# Sistema de Biblioteca
+
+# ---------- Entrada ----------
+
+livros = []
+
+while True:
+#Em resumo, tava dando um erro brutal, toda vez que faziamos algo o sistema não retornava, então fui pesquisar e precisava do while true para ter esse retorno
+#Pelo que vi, ele serve como loop infinito, então se quiser parar tem que dar um break em algo, acho que seria bom na aba de sair do sistema mesmo.
+
+  print("============================")
+  print("            Tooca           ")
+  print("============================")
+  print("    Sistema de Biblioteca   ")
+  print("============================")
+
+  print("\nBem vindo ao Tooca, o sistema de biblioteca virtual")
+  print("\nEscolha uma das opções abaixo")
+
+  print('\n1 = Funcionário')
+  print('2 = Estudante')
+  print('3 = Sair')
+
+  print()
+  opção = input('Escolha uma opção: ')
+
+  # ---------- Aba funcionário ----------
+
+  #Queria colocar que pra entrar colocasse uma senha específica (IDEIA POVO)
+
+  if opção == "1":
+    print("\n============================")
+    print("     Aba de funcionário     ")
+    print("============================")
+
+    print('\n1 = Cadastrar Livros')
+    print('2 = Sair do sistema')
+
+    print()
+    opção_funcionário = input('Escolha uma opção: ')
+
+     # ==== Aba funcionário - Cadastro de Livro ====
+
+    if opção_funcionário == "1":
+      nome_livro = input("Nome do livro: ")
+      autor_livro = input("Nome do autor: ")
+      categoria = input("Nome da categoria: ")
+
+      livro = {
+          "Nome": nome_livro,
+          "Autor": autor_livro,
+          "Categoria": categoria
+      }
+
+      livros.append(livro)
+      print("Livro Cadastrado")
+
+    # ==== Aba funcionário - Saída do sistema ====
+
+    elif opção_funcionário == "2":
+      print("\nAté a próxima!")
+      print("Encerrando o sistema...")
+      break
+
+    else:
+      print("\nOpção inválida")
+      print()
+
+      #Tava tentando fazer retornar a aba escolhida, mas volta pro início, tentar ver isso
+
+
+  # ---------- Aba Estudante ----------
+
+  elif opção == "2":
+    print("\n============================")
+    print("      Aba de Estudante      ")
+    print("============================")
+
+    print('\n1 = Cadastrar Livros')
+    print('2 = Sair do sistema')
+
+    print()
+    opção_funcionário = input('Escolha uma opção: ')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  # ---------- Aba Sair ----------
+
+  elif opção_funcionário == "3":
+    print("\nAté a próxima!")
+    print("Encerrando o sistema...")
+    break
+
+  # ---------- Opção Errada / Que não existe ----------
+
+  else:
+      print("\nOpção inválida")
