@@ -46,12 +46,30 @@ while True:
     if opção_funcionário == "1":
       nome_livro = input("Nome do livro: ")
       autor_livro = input("Nome do autor: ")
-      categoria = input("Nome da categoria: ")
+
+      categorias = [
+          "Literatura infantil", "Literatura juvenil", "Educação",
+          "Ficção", "Terror", "Suspense/thriller", "Fantasia",
+          "Romance", "História", "Filosofia", "Ficção científica",
+          "Bibliografia"
+      ]
+
+      print(categorias)
+
+      categoria = int(input("\nEscolha a categoria (1 e 12): ")) #São 12 até agora]
+
+      if 1 <= categoria <= 12:
+          print("\nCategoria:", categorias[categoria - 1])
+
+      else:
+          print("Categoria Inválida")
+
+#Essa aba vai ser categoria
 
       livro = {
           "Nome": nome_livro,
           "Autor": autor_livro,
-          "Categoria": categoria
+          "Categoria": categorias[categoria - 1]
       }
 
       livros.append(livro)
@@ -62,6 +80,13 @@ while True:
     elif opção_funcionário == "2":
       print(livros)
 
+    # ==== Aba funcionário - Deletar Livros ====
+
+    elif opção_funcionário == "3":
+      print("\nRelate qual livro deseja excluir")
+
+      livros.append(livro)
+
     # ==== Aba funcionário - Saída do sistema ====
 
     elif opção_funcionário == "4":
@@ -71,7 +96,6 @@ while True:
 
     else:
       print("\nOpç]ão inválida")
-      print()
 
       #Tava tentando fazer retornar a aba escolhida, mas volta pro início, tentar ver isso
 
