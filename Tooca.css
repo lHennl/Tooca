@@ -1,1 +1,82 @@
+/* Gerais */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Cabeçalho */
+
+header {
+    background-color: #D4775D;
+}
+
+.cabecalho-principal {
+    max-width: 100%;
+    height: 180px;
+    margin: 0px 0px 0px 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+/* Área Da Logo */
+
+.logo {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Nome */
+
+.cabecalho-principal h1 {
+    color: white;
+    font-size: 64px;
+    font-weight: normal;
+    margin: 0;
+}
+
+
+/* Barra Inferior Do Cabeçalho */
+
+.menu {
+    background-color: #79564D;
+}
+
+
+/* Configuração da Barra Inferior */
+
+.menu ul {
+    max-width: 100%;
+    height: 40px;
+    margin: auto;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+
+    list-style: none;
+}
+
+
+/* Links na Barra */
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0px 0px 0px 35px;
+}
+
+section {
+    max-width: 100%;
+    margin: auto;
+}
 
