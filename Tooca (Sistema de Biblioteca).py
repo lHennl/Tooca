@@ -1,8 +1,10 @@
-# Sistema de Biblioteca
-
-# ---------- Entrada ----------
+#---------- Entrada ----------
 
 livros = []
+Estudantes = []
+
+#To testando, aba das senhas
+senha_funcionario = "Tooca90028922"
 
 while True:
 #Em resumo, tava dando um erro MEDIOCRE, toda vez que faziamos algo o sistema não retornava, então fui pesquisar e precisava do while true para ter esse retorno
@@ -24,118 +26,182 @@ while True:
   print()
   opção = input('Escolha uma opção: ')
 
-  # ---------- Aba funcionário ----------
-
-  #Queria colocar que pra entrar colocasse uma senha específica (IDEIA POVO)
+#---------- Aba funcionário ----------
 
   if opção == "1":
-    print("\n============================")
-    print("     Aba de funcionário     ")
-    print("============================")
 
-    print('\n1 = Cadastrar Livros')
-    print('2 = Listar Livros')
-    print('3 = Excluir Livros')
-    print('4 = Sair do sistema')
+    #--- Senha ---
+    senha_digitada = input("Digite a senha: ")
+
+    if senha_digitada == senha_funcionario:
+      print("\nAcesso Permitido UHUUUUUU")
+
+      while True:
+        print("\n============================")
+        print("     Aba de funcionário     ")
+        print("============================")
+
+        print('\n1 = Cadastrar Livros')
+        print('2 = Listar Livros')
+        print('3 = Excluir Livros')
+        print('4 = Retornar ao início')
+
+        print()
+        opção_funcionário = input('Escolha uma opção: ')
+
+  # ==== Aba funcionário - Cadastro de Livro ====
+
+        if opção_funcionário == "1":
+          nome_livro = input("Nome do livro: ")
+          autor_livro = input("Nome do autor: ")
+
+    #Essa aba vai ser categoria
+
+          categorias = [
+              "Literatura infantil", "Literatura juvenil", "Educação",
+              "Ficção", "Terror", "Suspense/thriller", "Fantasia",
+              "Romance", "História", "Filosofia", "Ficção científica",
+              "Bibliografia"
+          ]
+
+          print(categorias)
+
+          categoria = int(input("\nEscolha a categoria (1 e 12): ")) #São 12 até agora]
+
+          if 1 <= categoria <= 12:
+              print("\nCategoria:", categorias[categoria - 1])
+
+          else:
+              print("Categoria Inválida")
+
+
+          livro = {
+              "Nome": nome_livro,
+              "Autor": autor_livro,
+              "Categoria": categorias[categoria - 1]
+          }
+
+          livros.append(livro)
+          print("\nLivro Cadastrado")
+
+  # ==== Aba funcionário - Listar Livros ====
+
+        elif opção_funcionário == "2":
+          print(livros)
+
+  # ==== Aba funcionário - Deletar Livros ====
+
+        elif opção_funcionário == "3":
+
+          nome_excluir = input("\nRelate qual livro deseja excluir")
+
+          #Em resumo do que fiz aqui
+
+          for livro in livros:
+            if livro["Nome"] == nome_excluir:
+              livros.remove(livro)
+              print("\nLivro Removido UHUUUU")
+              break
+
+          else:
+            print("Livro não foi encontrado")
+
+  # ==== Aba funcionário - Retorno ao início ====
+
+        elif opção_funcionário == "4":
+          break
+
+        else:
+          print("\nOpção inválida")
+
+    #Tava tentando fazer retornar a aba escolhida, mas volta pro início, "tentar ver isso"
+
+    else:
+      Print("\nSenha Incorreta")
+
+
+
+
+#---------- Aba Estudante ----------
+
+
+  elif opção == "2":
+    print('\n1 = Entrar na Conta')
+    print('2 = Criar uma conta')
+    print('3 = Voltar para o Início')
 
     print()
-    opção_funcionário = input('Escolha uma opção: ')
+    opção_login = input("Escolha uma opção: ")
 
-     # ==== Aba funcionário - Cadastro de Livro ====
 
-    if opção_funcionário == "1":
-      nome_livro = input("Nome do livro: ")
-      autor_livro = input("Nome do autor: ")
+    #--- Entrar na Conta --- AHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH
 
-      categorias = [
-          "Literatura infantil", "Literatura juvenil", "Educação",
-          "Ficção", "Terror", "Suspense/thriller", "Fantasia",
-          "Romance", "História", "Filosofia", "Ficção científica",
-          "Bibliografia"
-      ]
+    if opção_login == "1":
 
-      print(categorias)
+      nome_usuário = input("Nome do Usuário: ")
+      senha_usuário = input("Senha do Usuário: ")
 
-      categoria = int(input("\nEscolha a categoria (1 e 12): ")) #São 12 até agora]
+      for estudante in Estudantes:
+            if estudante["Nome"] == nome_usuário and estudante["Senha"] == senha_usuário:
+              print("Login efetivado com sucesso UWUUUUU")
 
-      if 1 <= categoria <= 12:
-          print("\nCategoria:", categorias[categoria - 1])
+              while True:
+                  print("\n============================")
+                  print("     Aba de Estudante    ")
+                  print("============================")
+
+                  print('\n1 = Visualizar Livros')
+                  print('2 = Solicitar empréstimo')
+                  print('3 = Consultar os empréstimos (inventário)')
+                  print('3 = Voltar ao menu principal')
+
+                  print()
+                  opção_estudante = input('Escolha uma opção: ')
+
+                  if opção_estudante == "1":
+                    print("Teste")
+                  
+                  elif opção_estudante == "2":
+                    print("Teste")
+
+                  elif opção_estudante == "3":
+                    print("Teste")
+
+                  elif opção_estudante == "4":
+                   print("Teste")
+
+                  else:
+                    print("Opção Inválida")
+
+
+              break
 
       else:
-          print("Categoria Inválida")
+        print("Login ou senha inválidos, ou não criados")
 
-#Essa aba vai ser categoria
 
-      livro = {
-          "Nome": nome_livro,
-          "Autor": autor_livro,
-          "Categoria": categorias[categoria - 1]
-      }
+    #--- Criar Conta ---
 
-      livros.append(livro)
-      print("Livro Cadastrado")
+    elif opção_login == "2":
+          nome_usuário = input("Nome do Usuário: ")
+          senha_usuário = input("Senha do Usuário: ")
 
-    # ==== Aba funcionário - Listar Livros ====
+          Estudante = {
+              "Nome": nome_usuário,
+              "Senha": senha_usuário,
+          }
 
-    elif opção_funcionário == "2":
-      print(livros)
+          Estudantes.append(Estudante)
+          print("\nUsuário Cadastrado")
 
-    # ==== Aba funcionário - Deletar Livros ====
 
-    elif opção_funcionário == "3":
-      print("\nRelate qual livro deseja excluir")
+    #--- Voltar ao início ---
 
-      livros.append(livro)
-
-    # ==== Aba funcionário - Saída do sistema ====
-
-    elif opção_funcionário == "4":
-      print("\nAté a próxima!")
-      print("Encerrando o sistema...")
+    elif opção_login == "3":
       break
 
     else:
-      print("\nOpç]ão inválida")
-
-      #Tava tentando fazer retornar a aba escolhida, mas volta pro início, tentar ver isso
-
-
-  # ---------- Aba Estudante ----------
-
-  elif opção == "2":
-    print("\n============================")
-    print("      Aba de Estudante      ")
-    print("============================")
-
-    print('\n1 = Visualizar Livros')
-    print('2 = Pesquisar Livros')
-    print('3 = Solicitar emprestímos')
-    print('4 = Consultar emprestímos (Inventário)')
-
-    print()
-    opção_funcionário = input('Escolha uma opção: ')
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  # ---------- Aba Sair ----------
-
-  elif opção_funcionário == "3":
-    print("\nAté a próxima!")
-    print("Encerrando o sistema...")
-    break
-
-  # ---------- Opção Errada / Que não existe ----------
-
-  else:
       print("\nOpção inválida")
+
+#--- Fim da Conta ---
+
