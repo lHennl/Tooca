@@ -2,6 +2,7 @@
 
 livros = []
 Estudantes = []
+Inventário = []
 
 #To testando, aba das senhas
 senha_funcionario = "Tooca90028922"
@@ -54,6 +55,7 @@ while True:
         if opção_funcionário == "1":
           nome_livro = input("Nome do livro: ")
           autor_livro = input("Nome do autor: ")
+          ISBN = int(input("Código do livro (ISBN): ")) #Adicionei depois porque descobri depois, não sabia que se chamava ISBN, e seria mais facil pro aluno também
 
     #Essa aba vai ser categoria
 
@@ -78,6 +80,7 @@ while True:
           livro = {
               "Nome": nome_livro,
               "Autor": autor_livro,
+              "ISBN": ISBN,
               "Categoria": categorias[categoria - 1]
           }
 
@@ -153,22 +156,44 @@ while True:
                   print('\n1 = Visualizar Livros')
                   print('2 = Solicitar empréstimo')
                   print('3 = Consultar os empréstimos (inventário)')
-                  print('3 = Voltar ao menu principal')
+                  print('4 = Voltar ao menu principal')
 
                   print()
                   opção_estudante = input('Escolha uma opção: ')
 
                   if opção_estudante == "1":
-                    print("Teste")
-                  
+                    if len(livros) == 0:
+                      print("Nenhum livro disponível no sistema TURURU")
+
+                    else:
+                      print("\n============================")
+                      print("=====Catálogo de livros=====")
+                      print("============================")
+
+                      for livro in livros:
+                        print()
+                        print("Nome: ", livro["Nome"])
+                        print("Autor: ", livro["Autor"])
+                        print("Categoria: ", livro["Categoria"])
+                        print("ISBN: ", livro["ISBN"])
+
+
                   elif opção_estudante == "2":
-                    print("Teste")
+                    Código = int(input("\nDigite o código do Livro desejado: "))
+
+                    if Código == ISBN:
+                      Inventário.append(livro)
+                      print("Livro adicionado ao seu inventário")
+
+                    else:
+                      print("Livro Inválido, não foi encontrado no sistema")
+
 
                   elif opção_estudante == "3":
-                    print("Teste")
+                    print(Inventário)
 
                   elif opção_estudante == "4":
-                   print("Teste")
+                   break
 
                   else:
                     print("Opção Inválida")
@@ -198,6 +223,7 @@ while True:
     #--- Voltar ao início ---
 
     elif opção_login == "3":
+      print("Retornando ao menu principal")
       break
 
     else:
@@ -205,3 +231,13 @@ while True:
 
 #--- Fim da Conta ---
 
+
+#---------- Aba Sair ----------
+
+  elif opção == "3":
+    print("\nAgradecemos pela preferência com o Tooca")
+    print("\nAté Mais")
+    break
+
+  else:
+    print("\nOpção inválida")
