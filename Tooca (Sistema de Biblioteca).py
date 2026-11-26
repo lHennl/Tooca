@@ -5,7 +5,7 @@ Estudantes = []
 Inventário = []
 
 #To testando, aba das senhas
-senha_funcionario = "Tooca90028922"
+senha_funcionario = "Tooca40028922"
 
 while True:
 #Em resumo, tava dando um erro MEDIOCRE, toda vez que faziamos algo o sistema não retornava, então fui pesquisar e precisava do while true para ter esse retorno
@@ -101,7 +101,7 @@ while True:
           #Em resumo do que fiz aqui
 
           for livro in livros:
-            if livro["Nome"] == nome_excluir:
+            if livro["ISBN"] == nome_excluir:
               livros.remove(livro)
               print("\nLivro Removido UHUUUU")
               break
@@ -121,8 +121,6 @@ while True:
 
     else:
       Print("\nSenha Incorreta")
-
-
 
 
 #---------- Aba Estudante ----------
@@ -154,12 +152,16 @@ while True:
                   print("============================")
 
                   print('\n1 = Visualizar Livros')
-                  print('2 = Solicitar empréstimo')
-                  print('3 = Consultar os empréstimos (inventário)')
-                  print('4 = Voltar ao menu principal')
+                  print('2 = Pesquisar Livros')
+                  print('3 = Solicitar empréstimo')
+                  print('4 = Consultar os empréstimos (inventário)')
+                  print('5 = Voltar ao menu principal')
 
                   print()
                   opção_estudante = input('Escolha uma opção: ')
+
+
+                  # ==== Aba Aluno - Ver Livros ====
 
                   if opção_estudante == "1":
                     if len(livros) == 0:
@@ -178,7 +180,34 @@ while True:
                         print("ISBN: ", livro["ISBN"])
 
 
-                  elif opção_estudante == "2":
+                  # ==== Aba Aluno - Pesquisar ====
+
+                  # Tô tentando criar, ainda tô ajeitando, mas é preciso ter pesquisa, senao seria complicado ser uma biblioteca
+                  # Além disso queria uma mensagem de feedback antes de cadastrar o livro, tipo uma pergunta
+
+                  elif opção_estudante == "2": 
+
+                      pesquisa = input("Digite o nome do livro desejado: ")
+
+                      for livro in livros:
+
+                        if pesquisa == livro["Nome"]:
+
+                          print()
+                          print("\nLivro encontrado")
+                          print("Nome: ", livro["Nome"])
+                          print("Autor: ", livro["Autor"])
+                          print("Categoria: ", livro["Categoria"])
+                          print("ISBN: ", livro["ISBN"])
+                          break
+
+                        else:
+                          print("Livro não encontrado tururu")
+
+
+                  # ==== Aba Aluno - Cadastrar o livro ====
+
+                  elif opção_estudante == "3":
                     Código = int(input("\nDigite o código do Livro desejado: "))
 
                     if Código == ISBN:
@@ -188,11 +217,16 @@ while True:
                     else:
                       print("Livro Inválido, não foi encontrado no sistema")
 
-
-                  elif opção_estudante == "3":
-                    print(Inventário)
+                
+                  # ==== Aba Aluno - Ver seu inventário ====
 
                   elif opção_estudante == "4":
+                    print(Inventário)
+
+
+                  # ==== Aba Aluno - Voltar pro início ====
+
+                  elif opção_estudante == "5":
                    break
 
                   else:
@@ -241,3 +275,6 @@ while True:
 
   else:
     print("\nOpção inválida")
+
+#criar pesquisa povooooooooooooo
+#e antes de colocar cadastro coloque um feedback
