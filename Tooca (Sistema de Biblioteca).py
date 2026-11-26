@@ -5,7 +5,7 @@ Estudantes = []
 Inventário = []
 
 #To testando, aba das senhas
-senha_funcionario = "Tooca40028922"
+senha_funcionario = "Tooca"
 
 while True:
 #Em resumo, tava dando um erro MEDIOCRE, toda vez que faziamos algo o sistema não retornava, então fui pesquisar e precisava do while true para ter esse retorno
@@ -66,6 +66,8 @@ while True:
               "Bibliografia"
           ]
 
+          print("\n=====Categorias=====")
+          print()
           print(categorias)
 
           categoria = int(input("\nEscolha a categoria (1 e 12): ")) #São 12 até agora]
@@ -89,14 +91,30 @@ while True:
 
   # ==== Aba funcionário - Listar Livros ====
 
+  # Tô tentando deixar melhor essa parte, mais bonito visualmente
+
         elif opção_funcionário == "2":
-          print(livros)
+
+          if len(livros) == 0:
+            print("Não há livros disponíveis no sistema")
+
+          else:
+            print()
+            print("============================")
+            print("=====Catálogo de livros=====")
+            print("============================")
+
+            for livro in livros:
+              print("\nNome: ", livro["Nome"])
+              print("Autor: ", livro["Autor"])
+              print("Categoria: ", livro["Categoria"])
+              print("ISBN: ", livro["ISBN"])
 
   # ==== Aba funcionário - Deletar Livros ====
 
         elif opção_funcionário == "3":
 
-          nome_excluir = input("\nRelate qual livro deseja excluir")
+          nome_excluir = int(input("\nRelate qual livro deseja excluir (ISBN): "))
 
           #Em resumo do que fiz aqui
 
@@ -120,7 +138,7 @@ while True:
     #Tava tentando fazer retornar a aba escolhida, mas volta pro início, "tentar ver isso"
 
     else:
-      Print("\nSenha Incorreta")
+      print("\nSenha Incorreta")
 
 
 #---------- Aba Estudante ----------
@@ -185,7 +203,7 @@ while True:
                   # Tô tentando criar, ainda tô ajeitando, mas é preciso ter pesquisa, senao seria complicado ser uma biblioteca
                   # Além disso queria uma mensagem de feedback antes de cadastrar o livro, tipo uma pergunta
 
-                  elif opção_estudante == "2": 
+                  elif opção_estudante == "2":
 
                       pesquisa = input("Digite o nome do livro desejado: ")
 
@@ -206,22 +224,40 @@ while True:
 
 
                   # ==== Aba Aluno - Cadastrar o livro ====
+                  # Adicionei uma opção de escolha antes de colocar no inventário, uma pergunta, bem simples
 
                   elif opção_estudante == "3":
-                    Código = int(input("\nDigite o código do Livro desejado: "))
+                    nome_livrinho = (input("\nDigite o nome do Livro desejado: "))
 
-                    if Código == ISBN:
-                      Inventário.append(livro)
-                      print("Livro adicionado ao seu inventário")
+                    if nome_livrinho == nome_livro:
+                      print("\nLivro encontrado")
+                      print("\nTítulo: ", livro)
+
+                      confirmar = input("\nDeseja colocar esse livro ao seu inventário (Sim / Não): ")
+
+                      if confirmar == "Sim" or confirmar == "sim":
+                        Inventário.append(livro)
+                        print("\nLivro adicionado ao seu inventário")
+
+                      elif confirmar == "Não" or confirmar == "não":
+                        print("\nLivro não foi adicionado ao inventário")
+
+                      else:
+                        print("\nOpção inválida")
 
                     else:
                       print("Livro Inválido, não foi encontrado no sistema")
 
-                
+
                   # ==== Aba Aluno - Ver seu inventário ====
+                  # Tentando melhorar também
 
                   elif opção_estudante == "4":
-                    print(Inventário)
+                    if len(Inventário) == 0:
+                      print("Não há nenhum livro disponível em seu inventário ", nome_usuário, ".")
+                    
+                    else:
+                      print(Inventário)
 
 
                   # ==== Aba Aluno - Voltar pro início ====
