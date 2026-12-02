@@ -80,7 +80,7 @@ while True:
               "Categoria": categorias[categoria - 1]
             }
 
-            for livro_existente in livros: #Criei para não haver repetição, o for vai percorrer a lista de livros e verificar se o ISBN já existe, se existir, ele não vai adicionar o livro e vai mostrar a mensagem de que o livro já está cadastrado.
+            for livro_existente in livros:
               if livro_existente["ISBN"] == ISBN:
                 print("\nLivro já cadastrado no sistema")
                 break
@@ -206,7 +206,7 @@ while True:
 
                       for livro in livros:
 
-                        if pesquisa.lower() == livro["Nome"].lower(): #Usei o lower porque meio que funciona se estiver minusculo ou maiusculo a pesquisa!
+                        if pesquisa.lower() == livro["Nome"].lower():
 
                           print()
                           print("\nLivro encontrado")
@@ -227,13 +227,13 @@ while True:
 
                     for livro in livros:
 
-                      if nome_livrinho.lower() == livro["Nome"].lower(): #Usei o lower porque meio que funciona se estiver minusculo ou maiusculo a pesquisa!
+                      if nome_livrinho.lower() == livro["Nome"].lower():
                         print("\nLivro encontrado")
                         print("\nTítulo: ", livro["Nome"])
 
                         confirmar = input("\nDeseja colocar esse livro ao seu inventário (Sim / Não): ")
 
-                        if confirmar.lower() == "sim": #Pensei em adicionar livro se não for repetido!, vou ver se consigo / Revisão futura, muito melhor usar o lower!
+                        if confirmar.lower() == "sim":
 
                           if livro not in estudante["Inventário"]:
                             estudante["Inventário"].append(livro)
@@ -299,7 +299,7 @@ while True:
           }
 
           for Estudante_Existente in Estudantes:
-              if Estudante_Existente["Nome"].lower() == nome_usuário.lower(): #Usei o lower porque meio que funciona se estiver minusculo ou maiusculo a pesquisa, BORAA!
+              if Estudante_Existente["Nome"].lower() == nome_usuário.lower():
                 print("\nUsúario já cadastrado no sistema")
                 break
 
