@@ -107,8 +107,8 @@ O funcionamento é baseado em menus interativos, estruturas condicionais e laço
 
 4. Siga as opções apresentadas no menu principal.
 
-[!TIP]
-> **Certifique-se de ter o Python 3 instalado antes de executar o programa. Utilize o terminal do VS Code para iniciar o sistema**
+>[!TIP]
+>**Certifique-se de ter o Python 3 instalado antes de executar o programa. Utilize o terminal do VS Code para iniciar o sistema**
 
 <!-- Fluxograminha Maroto (Fluxograma) -->
 
