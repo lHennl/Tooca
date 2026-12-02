@@ -7,74 +7,156 @@
 
 ## Sumário
 - [Sobre](#sobre)
+- [Objetivo](#objetivo)
 - [Funcionalidades](#funcionalidades)
-- [Tecnologias Utilizadas](#tecnologias_utilizadas)
-- [Estrutura do projeto](#estutura_do_projeto)
-- [Instalação](instalação)
-- [Como utilizar](como_utilizar)
-- [Desenvolvedores](desenvolvedores)
-- [Licença](licença)
+- [Tecnologias e Conteúdos Utilizados](#tecnologias-e-conteúdos-utilizados)
+- [Funcionamento do Sistema](#funcionamento-do-sistema)
+- [Como executar](#como-executar)
+- [Funcionalidades](#funcionalidades)
+- [Fluxograma](#fluxograma)
+- [Estrutura do Repositório](#estrutura-do-repositório)
+- [Informações](#informações)
+- [Integrantes da Equipe](integrantes_da_equipe)
 
 <!-- Essa parte seria a descrição do projeto (Sobre) -->
 
 ## Sobre
-**Tooca** trata-se de uma alternativa prática e colaborativa de um sistema de encontro e disponibilização de livros de quaisquer tipos de gêneros e gostos para introduzir a população em geral a começar se a afeiçoar pela aptidão a leitura. `Tooca`
+**Tooca** trata-se de um sistema desenvolvido para simular o funcionamento de uma biblioteca, permitindo que funcionários e estudantes realizem operações de maneira simples e organizada. `Tooca`
 
-A escolha será vasta, no sistema contém:
-  - Categorias
-      - Literatura infantil
-      - Literatura juvenil
-      - Educação
-      - Ficção
-      - Terror
-      - Suspense/thriller
-      - Fantasia
-      - Romance
-      - História
-      - Filosofia
-      - Ficção científica
-  
-  - BestSellers
-  - Em alta
-  - Recomendação
-  - Aba de Pesquisa
-  - Aba de Autor
-  - Perfil (Meu progresso /  Minha estante)
-  
+O projeto surgiu da proposta de desenvolver uma solução utilizando os conhecimentos de programação estudados em sala de aula, aplicando lógica de programação e estruturas fundamentais da linguagem Python.
+
 
 > [!NOTE]
 > **É importante destacar que o projeto está em desenvolvimento contínuo, ou seja, pode haver erros e itens ainda não adicionados**
 
+<!-- Essa parte seria o Objetivo do projeto (objetivo) -->
+
+## Objetivo
+Desenvolver um sistema funcional de biblioteca que permita organizar o catálogo de livros, gerenciar estudantes e registrar solicitações de empréstimos, facilitando o controle das atividades realizadas.
+
+<!-- Essa parte seria as Funcionalidades do projeto (Funcionalidades) -->
+<!-- Tô fazendo isso só para dividir -->
+
 ## Funcionalidades
-Em retorno, as funcionalidades do projeto **Tooca** são múltiplas, contendo as principais, ou seja, os requesitos funcionais e não funcionais, por isso vai muito além das escolhas bases recitada em [Sobre](#sobre), sendo elas:
+Em retorno, o **Tooca** possui funcionalidades voltadas à organização e ao gerenciamento da biblioteca, oferecendo diferentes opções de acesso para funcionários e estudantes. Cada perfil conta com recursos específicos para facilitar a administração do acervo e a consulta aos livros disponíveis, por isso vai muito além das escolhas bases recitada em [Sobre](#sobre), sendo elas:
 
-### Funcionais
-1. Página inicial (conterá a aba de recomendação)
-2. Aba de Categorias
-3. Aba de BestSellers
-4. Aba de Pesquisa
-5. Aba de Inventário
-6. Aba de Autor (Mostra todos os livros escritos por um autor específico que estão no sistema)
-7. Livros (nome, categoria, faixa etária, avaliação / feedback)
-8. Aba de Perfil (Livros desejados, não lidos, lendo e lidos)
+### Funcionário
+- Acesso ao sistema por senha.
+- Cadastro de livros.
+- Consulta ao catálogo.
+- Remoção de livros pelo ISBN.
+- Gerenciamento do acervo da biblioteca.
 
-### Não Funcionais
-1. Tempo de carregamento curto (2 a 3 segundos por tela)
-2. Segurança do usuário no sistema
-3. Acessibilidade
+### Estudante
+- Cadastro de estudantes.
+- Login na conta.
+- Visualização do catálogo de livros.
+- Pesquisa de livros.
+- Solicitação de empréstimos.
+- Consulta ao inventário.
+
+### Organização
+- Armazenamento de livros.
+- Registro de estudantes.
+- Controle do inventário.
+- Validação de entradas.
+- Navegação por menus interativos.
 
 > [!IMPORTANT]
-> **Nossa equipe está realizando e idealizando criações de funções futuras, para ideias e feedbacks tanto de erros quanto de adicionais ao projeto, pode nos contatar**
+> **O sistema possui opções específicas para funcionários e estudantes, permitindo diferentes operações de acordo com o tipo de acesso**
 
-## Tecnologias Utilizadas
-## Estrutura do projeto
-## Instalação
-### Projeto
+<!-- Essa parte seria as Tecnologias e Conteúdos Utilizados no projeto (Tecnologias e Conteúdos Utilizados) -->
 
-### Fluxograma
-https://miro.com/app/board/uXjVERHSG40=/?share_link_id=594531961048
-### Slide
+## Tecnologias e Conteúdos Utilizados
+O projeto foi desenvolvido utilizando:
 
-## Como utilizar
-## Desenvolvedores
-## Licença
+- **Python:** linguagem utilizada na construção do sistema.
+- **input() e print():** entrada e exibição de informações.
+- **if, elif e else:** estruturas condicionais.
+- **while e for:** estruturas de repetição.
+- **Listas e dicionários:** armazenamento e organização dos dados.
+- **append() e remove():** manipulação de informações.
+- **Variáveis:** armazenamento de dados durante a execução.
+- **Fluxograma:** representação das etapas e decisões do sistema
+
+<!-- Essa parte seria sobre como funciona o projeto / sistema (Funcionamento do Sistema) -->
+
+## Funcionamento do Sistema
+O sistema apresenta um menu principal com opções de acesso para funcionários, estudantes ou encerramento do programa.
+Cada usuário possui opções específicas de acordo com seu tipo de acesso. O programa recebe as informações, realiza as verificações necessárias e apresenta os resultados na tela.
+O funcionamento é baseado em menus interativos, estruturas condicionais e laços de repetição
+
+<!-- É o como executar, já é claro (Como executar) -->
+
+## Como executar
+
+### Requesitos
+- Visual Studio Code, Python 3, Collab ou outro ambiente de desenvolvimento de python acessível aberto.
+
+### Passo a Passo
+
+1. Clone ou baixe o repositório para seu computador.
+
+2. Abra a pasta do projeto no Visual Studio Code.
+
+3. Execute o seguinte comando no terminal:
+
+   ```bash
+   python "Tooca (Sistema de biblioteca).py"
+   ```
+
+4. Siga as opções apresentadas no menu principal.
+
+[!TIP]
+> **Certifique-se de ter o Python 3 instalado antes de executar o programa. Utilize o terminal do VS Code para iniciar o sistema**
+
+<!-- Fluxograminha Maroto (Fluxograma) -->
+
+## Fluxograma
+O fluxograma apresenta a estrutura lógica do TOoca, demonstrando o início do sistema, as opções disponíveis, as decisões realizadas e os caminhos percorridos durante a execução.
+
+O arquivo está disponível na pasta `fluxograma`.
+
+<!-- Toda a parte do repositório, onde fica os arquivos, pastas, entre outros, é uma árvore, para saber! (Estrutura do Repositório) -->
+
+## Estrutura do Repositório
+```text
+Tooca/
+│
+├── README.md
+│
+├── codigo/
+│   └── tooca.py
+│
+├── fluxograma/
+│   └── fluxograma.png
+│
+├── slides/
+│   └── apresentacao.pdf
+│
+├── prints/
+    ├── menu-principal.png
+    ├── cadastro-livro.png
+    ├── consulta-livros.png
+    ├── cadastro-estudante.png
+    ├── emprestimo.png
+    └── encerramento.png
+```
+
+<!-- Aqui são as informações acadêmicas sobre o projeto, ou seja, a disciplina, professora, projeto, etc... (Informações) -->
+
+## Informações
+- **Disciplina:** Coding
+- **Docente:** Vitória Freire
+- **Projeto:** Tooca - Sistema de Gerenciamento de Biblioteca
+
+<!-- Por fim aqui é a aba de nomes do integrantes do projeto, a equipe!... (Integrantes da Equipe) -->
+
+## Integrantes da Equipe
+- Carlos Henrique Barros de Mello
+- Marinaldo Olivares dos Santos Filho
+- João Victor Santos Torres de Lima
+- Luiz Rayner Santos do Nascimento
+- Ryan Vilela de Omena
+
+**Tooca - Organização, acesso e incentivo à leitura.**
