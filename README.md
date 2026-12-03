@@ -13,7 +13,7 @@
 - [Funcionamento do Sistema](#funcionamento-do-sistema)
 - [Como executar](#como-executar)
 - [Funcionalidades](#funcionalidades)
-- [Fluxograma](#fluxograma)
+- [Materiais do Projeto](#materiais-do-projeto)
 - [Estrutura do Repositório](#estrutura-do-repositório)
 - [Informações](#informações)
 - [Integrantes da Equipe](integrantes_da_equipe)
@@ -102,7 +102,7 @@ O funcionamento é baseado em menus interativos, estruturas condicionais e laço
 3. Execute o seguinte comando no terminal:
 
    ```bash
-   python "Tooca (Sistema de biblioteca).py"
+   python "Tooca.py"
    ```
 
 4. Siga as opções apresentadas no menu principal.
@@ -117,8 +117,12 @@ O funcionamento é baseado em menus interativos, estruturas condicionais e laço
 ### Fluxograma
 - [Acessar Fluxograma do Sistema](https://miro.com/app/board/uXjVEHZmm38=/?share_link_id=452091068584)
 
+> O fluxograma também está disponível na pasta `Fluxograma/` do repositório Tooca.
+
 ### Apresentação do projeto
 - [Acessar Slides do Projeto](https://view.genially.com/6b018a7ac2b3153db9b42601)
+
+> A apresentação também está disponível na pasta `Slides/` do repositório Tooca.
 
 <!-- Toda a parte do repositório, onde fica os arquivos, pastas, entre outros, é uma árvore, para saber! (Estrutura do Repositório) -->
 
