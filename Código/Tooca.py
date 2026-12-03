@@ -31,7 +31,7 @@ while True:
     senha_digitada = input("Digite a senha: ")
 
     if senha_digitada == senha_funcionario:
-      print("\nAcesso Permitido UHUUUUUU")
+      print("\nAcesso Permitido")
 
       while True:
         print("\n============================")
@@ -162,7 +162,7 @@ while True:
 
       for estudante in Estudantes:
             if estudante["Nome"] == nome_usuário and estudante["Senha"] == senha_usuário:
-              print("Login efetivado com sucesso UWUUUUU")
+              print("Login efetivado com sucesso")
 
               while True:
                   print("\n============================")
@@ -217,7 +217,7 @@ while True:
                           break
 
                       else:
-                        print("Livro não encontrado tururu")
+                        print("Livro não encontrado")
 
 
                   # ==== Aba Aluno - Cadastrar o livro ====
