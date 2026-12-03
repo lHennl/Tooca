@@ -131,24 +131,28 @@ O funcionamento é baseado em menus interativos, estruturas condicionais e laço
 ```text
 Tooca/
 │
-├── README.md
-│
 ├── Código/
-│   └── tooca.py
+│   ├── Tooca Início do sistema.py
+│   └── Tooca.py
 │
-├── fluxograma/
-│   └── fluxograma.png
+├── Fluxograma/
+│   └── fluxograma.md
 │
-├── slides/
-│   └── apresentacao.pdf
+├── Prints do Sistema/
+│   ├── 1- Menu principal.png
+│   ├── 2- Acesso Funcionário.png
+│   ├── 3- Cadastro de Livros.png
+│   ├── 3.1- Cadastro de Livros.png
+│   ├── 4- Listar Livros.png
+│   ├── 5- Cadastro Estudante.png
+│   ├── 6- Emprestimo.png
+│   └── 7- Encerramento.png
 │
-├── prints/
-    ├── menu-principal.png
-    ├── cadastro-livro.png
-    ├── consulta-livros.png
-    ├── cadastro-estudante.png
-    ├── emprestimo.png
-    └── encerramento.png
+├── Slides/
+│   └── apresentacao.md
+│
+├── README.en.md
+└── README.md
 ```
 
 <!-- Prints do Sistema (Prints do Sistema) -->
