@@ -12,9 +12,10 @@
 - [Tecnologias e Conteúdos Utilizados](#tecnologias-e-conteúdos-utilizados)
 - [Funcionamento do Sistema](#funcionamento-do-sistema)
 - [Como executar](#como-executar)
-- [Funcionalidades](#funcionalidades)
 - [Materiais do Projeto](#materiais-do-projeto)
 - [Estrutura do Repositório](#estrutura-do-repositório)
+- [Prints do Sistema](#prints-do-sistema)
+- [Testes Realizados](#testes-realizados)
 - [Informações](#informações)
 - [Integrantes da Equipe](integrantes_da_equipe)
 
@@ -149,6 +150,21 @@ Tooca/
     ├── emprestimo.png
     └── encerramento.png
 ```
+
+<!-- Prints do Sistema (Prints do Sistema) -->
+
+## Prints do Sistema
+> As prints do sistema também está disponível na pasta `Prints do Sistema/` do repositório Tooca.
+
+<!-- Testes Realizados (Testes Realizados) -->
+
+## Testes Realizados
+- Cadastro de livro com informações válidas.
+- Tentativa de acesso com senha incorreta.
+- Pesquisa de livro inexistente.
+- Seleção de opção inválida no menu.
+- Verificação do cadastro de estudantes.
+
 
 <!-- Aqui são as informações acadêmicas sobre o projeto, ou seja, a disciplina, professora, projeto, etc... (Informações) -->
 
