@@ -154,7 +154,7 @@ Tooca/
 <!-- Prints do Sistema (Prints do Sistema) -->
 
 ## Prints do Sistema
-> As prints do sistema também está disponível na pasta `Prints do Sistema/` do repositório Tooca.
+> As prints do sistema também estão disponíveis na pasta `Prints do Sistema/` do repositório Tooca.
 
 <!-- Testes Realizados (Testes Realizados) -->
 
