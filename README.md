@@ -103,7 +103,7 @@ O funcionamento é baseado em menus interativos, estruturas condicionais e laço
 3. Execute o seguinte comando no terminal:
 
    ```bash
-   python "Tooca.py"
+   python "Código/Tooca.py"
    ```
 
 4. Siga as opções apresentadas no menu principal.
