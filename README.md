@@ -110,12 +110,15 @@ O funcionamento é baseado em menus interativos, estruturas condicionais e laço
 >[!TIP]
 >**Certifique-se de ter o Python 3 instalado antes de executar o programa. Utilize o terminal do VS Code para iniciar o sistema**
 
-<!-- Fluxograminha Maroto (Fluxograma) -->
+<!-- Materiais do Projeto Maroto (Materiais do Projeto) -->
 
-## Fluxograma
-O fluxograma apresenta a estrutura lógica do TOoca, demonstrando o início do sistema, as opções disponíveis, as decisões realizadas e os caminhos percorridos durante a execução.
+## Materiais do Projeto
 
-O arquivo está disponível na pasta `fluxograma`.
+### Fluxograma
+- [Acessar Fluxograma do Sistema](https://miro.com/app/board/uXjVEHZmm38=/?share_link_id=452091068584)
+
+### Apresentação do projeto
+- [Acessar Slides do Projeto](https://view.genially.com/6b018a7ac2b3153db9b42601)
 
 <!-- Toda a parte do repositório, onde fica os arquivos, pastas, entre outros, é uma árvore, para saber! (Estrutura do Repositório) -->
 
@@ -125,7 +128,7 @@ Tooca/
 │
 ├── README.md
 │
-├── codigo/
+├── Código/
 │   └── tooca.py
 │
 ├── fluxograma/
